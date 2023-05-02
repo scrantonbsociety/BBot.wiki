@@ -11,7 +11,7 @@ It is also possible to setup your development environment without the use of doc
 ## Table of Contents
  - [Setup Docker Desktop](#Setup-Docker-Desktop)
  - [Setup PSQL](#setup-psql)
- - Setup Python
+ - [Setup Python](#setup-python)
  - Setup Github Desktop
  - Cloning the repository
  - Install Pip Requirements
@@ -45,3 +45,7 @@ It is also possible to setup your development environment without the use of doc
     - Confirm that you are able to run the ```psql``` command from a new bash window 
       - **If you already have bash open close it and open it again** 
       - **If you are using bash through vscode close vscode and open it again**
+# Setup Python
+ - Download python from [this](https://www.python.org/downloads/) link
+ - Go through the python installation program making sure to check ```install python to system path``` so that python is accessible from the terminal
+ - Check to make sure you can run python from the command line terminal.  If it opens the microsoft store or gives a command not found error go through the installer again making sure to select the ```install python to system path``` option
