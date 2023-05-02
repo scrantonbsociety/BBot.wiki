@@ -24,10 +24,24 @@ It is also possible to setup your development environment without the use of doc
  - Run the exe file and follow the prompt.
    - If it asks you for an account you don't need to provide one
    - It may ask if you would like to run docker desktop on startup. You can disable this if you like
- - Verify docker desktop is functioning by running the following command from command line
- ```
-docker
-```
- - You should see the help command
+ - Verify docker desktop is functioning by running the ```docker``` from command line
+ - You should see a list of all the command line arguments for the docker program
    - if you get something like ```error connecting to docker``` then search for docker desktop on the start menu and run it.
 # Setup PSQL
+ - Download the postgres installer from [this](https://www.enterprisedb.com/downloads/postgres-postgresql-downloads) link
+ - When you get to the select components tab deselect everything except the psql client tools
+ - Make note of the installation directory it is usually located at ```C:\Program Files\PostgreSQL\15```
+ - Attempt to run the psql command from command prompt.  It should attempt to connect to the local server and eventually timeout
+    - If you get ```command not found``` you need to add psql to your path
+    - Navigate to the bin folder in file explorer your installation path.  It should be at ```C:\Program Files\PostgresSQL\15\bin```
+    - This folder should contain a lot of different programs.  Confirm that the ```psql.exe``` program is in the folder
+    - Copy the path from the top of the file explorer window and save it for later
+    - Search in the start menu for ```edit the system environment variables```
+    - Click the ```environment variables``` option from the menu
+    - Locate the ```system variables``` list and click on the path option
+    - Click the edit button below the ```system variables``` list
+    - Click add and paste in the saved bin folder path from earlier.
+    - Click save done and apply.
+    - Confirm that you are able to run the ```psql``` command from a new bash window 
+      - **If you already have bash open close it and open it again** 
+      - **If you are using bash through vscode close vscode and open it again**
