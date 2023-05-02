@@ -42,9 +42,9 @@ It is also possible to setup your development environment without the use of doc
     - Click the edit button below the ```system variables``` list
     - Click add and paste in the saved bin folder path from earlier.
     - Click save done and apply.
-    - Confirm that you are able to run the ```psql``` command from a new bash window 
-      - **If you already have bash open close it and open it again** 
-      - **If you are using bash through vscode close vscode and open it again**
+    - Confirm that you are able to run the ```psql``` command from a new cmd window 
+      - **If you already have cmd open close it and open it again** 
+      - **If you are using cmd through vscode close vscode and open it again**
 # Setup Python
  - Download python from [this](https://www.python.org/downloads/) link
  - Go through the python installation program making sure to check ```install python to system path``` so that python is accessible from the terminal
