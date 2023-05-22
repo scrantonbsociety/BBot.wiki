@@ -17,7 +17,7 @@ It is also possible to setup your development environment without the use of doc
  - [Setup VScode](#Setup-VScode)
  - [Install Pip Requirements](#install-pip-requirements)
  - [Getting bot token](#getting-bot-token)
- - [Modifying config files](#modifying-config-files)
+ - [Setup Config Files](#setup-config-files)
 
  # Setup Docker Desktop
  - Ensure you have WSL installed on your system.  If you don't have WSL installed follow [this](https://learn.microsoft.com/en-us/windows/wsl/install) guide
@@ -76,6 +76,23 @@ It is also possible to setup your development environment without the use of doc
 # Getting discord bot token
  - Click [this](https://discord.com/developers) to access the discord developer panel
  - Click New Application in the upper left corner
+ - Click the copy button under ```Application ID``` and keep it in a safe place. You will need this later.
  - Click ```Bot``` from the left side panel
- - Click reset token button next to the bot icon
+ - Click reset token button next to the bot icon and copy the bot token to a safe location. You will need it later
    - If you would like here is where you would change the bot icon
+ - Scroll down to ```Privileged Gateway Intents``` and enable ```Preciense Intent``` ```Server Message Intent``` and ```Message Content Intent```
+ - Click the save changes button at the bottom of the screen
+# Running Postgres Server
+ - Open terminal inside the project directory
+ - Open the postgres directory inside terminal
+   - You can use the built in terminal inside vscode
+   - To change to the postgres directory when you are inside the project directory type ```cd postgres```
+ - Once inside the postgres directory run the ```start.bat``` file
+   - It should download the postgres server automatically if you do not already have it installed
+   - If you get an error like ```unable to connect to docker daemon``` search for the docker desktop application in your start menu and run it from there.
+ - Then run the ```connect.bat``` file and confirm that you can connect to the server
+ - **Notes and useful info:**
+   - The server must be running before you start the bot. Otherwise the bot will throw a connection error
+   - You should stop the server when you are not using it.
+     - To stop the server press ```ctrl c ``` when inside the terminal running the server
+     - If you close the terminal while the server is running the server will continue to run in the background. To stop the server you would have to enter the docker desktop application and stop the server.
