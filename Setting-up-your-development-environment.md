@@ -18,6 +18,8 @@ It is also possible to setup your development environment without the use of doc
  - [Install Pip Requirements](#install-pip-requirements)
  - [Getting discord bot token](#getting-discord-bot-token)
  - [Running Postgres Server](#running-postgres-server)
+ - [Configuring the Bot](#configuring-the-bot)
+ - [Running the bot](#running-the-bot)
 
  # Setup Docker Desktop
  - Ensure you have WSL installed on your system.  If you don't have WSL installed follow [this](https://learn.microsoft.com/en-us/windows/wsl/install) guide
@@ -96,3 +98,24 @@ It is also possible to setup your development environment without the use of doc
    - You should stop the server when you are not using it.
      - To stop the server press ```ctrl c ``` when inside the terminal running the server
      - If you close the terminal while the server is running the server will continue to run in the background. To stop the server you would have to enter the docker desktop application and stop the server.
+# Configuring the bot
+ - Copy the ```auth.config``` file from the postgres directory into the root project directory
+ - Replace ```"PUT DISCORD BOT TOKEN HERE"``` with your discord bot token from the guide. (make sure you include the quotes)
+ - Make a copy of the ```bot.configexample``` from the root of the project directory and rename it to ```bot.config```
+ - Add your own work channel ID to the work channels list inside the config file
+   - If you do not want to specify a work channel remove the text between the 2 square brackets so that it is just an empty list
+     - **Ex:** ```"workChannels":[]```
+ - Add your discord account ID to the owners list to give yourself owners permission
+   - If you do not want to specify a bot owner (although it is recommended that you do) you can also make the list empty
+# Running the bot
+ - First ensure that you have the postgresql server running
+   - If it is not running run the ```start.bat``` file from inside the postgres directory
+ - Run the command ```python bot.py``` from within the project directory
+   - Confirm that the bot is able to connect to discord successfully and that it is shown as online inside the server directory
+ - Sync the discord bot commands with the client
+   - If you have not ran a sync yet you need to run the ```.forcesync``` command
+   - If you have ran the bot previously you can run the ```/sync``` command
+   - Both of these commands require that you are the bot owner so if you have not listed yourself as a bot owner you should do that
+ - Press ```ctrl R``` when you have your discord client open to restart it and reload the discord client and reload the discord commands
+ - Run a test command like ```/ping``` to verify that the discord bot is functioning
+ - **Congratulations!** You have successfully configured and ran the discord bot
