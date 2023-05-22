@@ -16,8 +16,8 @@ It is also possible to setup your development environment without the use of doc
  - [Cloning the repository](#cloning-the-repository)
  - [Setup VScode](#Setup-VScode)
  - [Install Pip Requirements](#install-pip-requirements)
- - [Getting bot token](#getting-bot-token)
- - [Setup Config Files](#setup-config-files)
+ - [Getting discord bot token](#getting-discord-bot-token)
+ - [Running Postgres Server](#running-postgres-server)
 
  # Setup Docker Desktop
  - Ensure you have WSL installed on your system.  If you don't have WSL installed follow [this](https://learn.microsoft.com/en-us/windows/wsl/install) guide
