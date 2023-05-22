@@ -12,11 +12,12 @@ It is also possible to setup your development environment without the use of doc
  - [Setup Docker Desktop](#Setup-Docker-Desktop)
  - [Setup PSQL](#setup-psql)
  - [Setup Python](#setup-python)
- - Setup Github Desktop
- - Cloning the repository
- - Install Pip Requirements
- - Getting bot token
- - Modifying config files
+ - [Setup Github Desktop](#setup-github-desktop)
+ - [Cloning the repository](#cloning-the-repository)
+ - [Setup VScode](#Setup-VScode)
+ - [Install Pip Requirements](#install-pip-requirements)
+ - [Getting bot token](#getting-bot-token)
+ - [Modifying config files](#modifying-config-files)
 
  # Setup Docker Desktop
  - Ensure you have WSL installed on your system.  If you don't have WSL installed follow [this](https://learn.microsoft.com/en-us/windows/wsl/install) guide
@@ -49,3 +50,32 @@ It is also possible to setup your development environment without the use of doc
  - Download python from [this](https://www.python.org/downloads/) link
  - Go through the python installation program making sure to check ```install python to system path``` so that python is accessible from the terminal
  - Check to make sure you can run python from the command line terminal.  If it opens the microsoft store or gives a command not found error go through the installer again making sure to select the ```install python to system path``` option
+# Setup Github Desktop
+ - Use [this](https://desktop.github.com/) link to download the github desktop installer
+ - Go through the installation steps to install github desktop on your machine
+ - Open github desktop and login with your github account
+# Cloning the Repository
+ - Locate the folder on your system that you want to install the system to. You do not need to create a project folder as it will be created for you.
+ - Once inside the folder open up a new command prompt window and type ```cd {path name}```.
+    - Command prompt can be opened by searching ```cmd``` on your start menu
+    - You can get the path name by opening file explorer and clicking on the path at the top of the file explorer window. It should then copy the text and allow you to copy and paste it into command prompt
+    - If the directory you are trying to switch to is located on another drive you may need to run ```{drive letter name}:``` **Ex:** ```Z:```
+  - Then execute ```git clone {repo link}``` inside the command prompt window
+    - In most cases this will be ```git clone https://github.com/scrantonbsociety/BBot.git```
+  - **IMPORTANT**: Change your default branch to the one you will be developing code for
+    - Execute ```git checkout {branch name}```
+      - **Ex:** ```git checkout dev```
+# Setup VScode
+ - If you have not already download vscode from [this](https://code.visualstudio.com/download) link
+ - Launch vscode and click open folder and locate the project directory
+ - Then select the terminal option from above and click new terminal
+ - By default the terminal opened will be in powershell
+   - You can change this by following the solution outlined in [this](https://stackoverflow.com/questions/72237050/change-default-terminal-in-vs-code-to-cmd) stack overflow post
+# Install Pip Requirements
+ - Execute ```pip install -r requirements.txt``` from inside the project repository
+# Getting discord bot token
+ - Click [this](https://discord.com/developers) to access the discord developer panel
+ - Click New Application in the upper left corner
+ - Click ```Bot``` from the left side panel
+ - Click reset token button next to the bot icon
+   - If you would like here is where you would change the bot icon
