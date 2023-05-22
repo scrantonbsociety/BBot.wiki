@@ -18,6 +18,8 @@ It is also possible to setup your development environment without the use of doc
  - [Install Pip Requirements](#install-pip-requirements)
  - [Getting discord bot token](#getting-discord-bot-token)
  - [Running Postgres Server](#running-postgres-server)
+ - [Adding the bot to your Server](#adding-the-bot-to-your-server)
+ - [Getting your discord user ID](#getting-discord-bot-token)
  - [Configuring the Bot](#configuring-the-bot)
  - [Running the bot](#running-the-bot)
 
@@ -98,6 +100,25 @@ It is also possible to setup your development environment without the use of doc
    - You should stop the server when you are not using it.
      - To stop the server press ```ctrl c ``` when inside the terminal running the server
      - If you close the terminal while the server is running the server will continue to run in the background. To stop the server you would have to enter the docker desktop application and stop the server.
+# Adding the bot to your server
+ - Find or create a discord server that you would like to use for testing your bot
+   - You must have admin permissions and thus the ability to add discord bots
+ - Replace your bot ID with the bot ID from earlier in the URL below
+ ```
+ https://discord.com/oauth2/authorize?client_id=INSERT_CLIENT_ID_HERE&scope=bot&permissions=1099511627775
+ ```
+  - Copy the URL into the browser
+  - Select the server you would like to invite from the dropdown and click add
+  - Confirm that the bot has joined the discord server
+  - Create a "work" channel and copy the channel ID. Keep this value in a safe place as you will need it for later.
+    - If you do not see the copy channel ID option you need to enable developer mode in your discord settings
+      - To do this click the cog under your discord username and click the advanced option from the sidebar
+      - Then click the enable developer options
+      - Now you should be able to see the copy channelID option
+# Getting your discord user ID
+ - Locate your name in any server
+ - Right click and select copyID
+ - Keep this value in a safe place you will need it for later.
 # Configuring the bot
  - Copy the ```auth.config``` file from the postgres directory into the root project directory
  - Replace ```"PUT DISCORD BOT TOKEN HERE"``` with your discord bot token from the guide. (make sure you include the quotes)
